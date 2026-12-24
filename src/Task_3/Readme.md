@@ -96,8 +96,8 @@ The order of items in the low-stock report may vary because HashMap does not gua
 
 ## Java Solution
 
-[View Java Implementation](Item.java)
-[View Java Implementation](Inventory.java)
+- [View Java Implementation](Item.java)
+- [View Java Implementation](Inventory.java)
 
 ## Complexity Analysis
 
