@@ -70,8 +70,8 @@ Withdrawn : 5000.0
 
 ## Java Solution
 
-[View Java Implementation](Driver.java)
-[View Java Implementation](Bank_Account.java)
+- [View Java Implementation](Driver.java)
+- [View Java Implementation](Bank_Account.java)
 
 ## Complexity Analysis
 
